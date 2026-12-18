@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "pstr": {
+      "type": "stdio",
+      "command": "ssh",
+      "args": [
+        "-o",
+        "BatchMode=yes",
+        "pstr-central",
+        "pstr",
+        "--project",
+        "rabitq-ssd",
+        "serve"
+      ]
+    },
+    "pstr-decide": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [".pstr/decide.py"]
+    }
+  }
+}
